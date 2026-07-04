@@ -1,0 +1,7 @@
+/* EpicEats App Global layout overrides */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-main);
+}
